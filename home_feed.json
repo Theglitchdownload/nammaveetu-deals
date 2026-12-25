@@ -1,7 +1,7 @@
 {
   "brand": "Nammaveetu Basket",
   "title": "Kitchen & Malligai Hot Deals",
-  "updated_at": "2026-12-25T04:56:22.144Z",
+  "updated_at": "2026-12-25T15:30:20.977Z",
   "total_deals": 220,
   "amazon_tag": "nammaveetubas-21",
   "deals": [
@@ -22,20 +22,20 @@
       "published_at": "2026-12-01T14:46:36.263Z"
     },
     {
-      "id": "amz-B0C627BWQC",
-      "asin": "B0C627BWQC",
-      "title": "GO DESi Peanut Chikki Bar (50 Pcs) @249. •",
+      "id": "amz-B0CS3QLZRD",
+      "asin": "B0CS3QLZRD",
+      "title": "Dates Dry Fruit Barfi, 200 gm @199. •",
       "store": "Amazon.in",
       "category": "Dry Fruits & Oil",
       "price_verified": true,
-      "current_price": 249,
-      "deal_price": 249,
+      "current_price": 199,
+      "deal_price": 199,
       "mrp": 0,
       "discount_pct": 0,
       "savings_amount": 0,
       "image_url": null,
-      "affiliate_url": "https://www.amazon.in/dp/B0C627BWQC?tag=nammaveetubas-21",
-      "published_at": "2026-11-29T12:59:26.780Z"
+      "affiliate_url": "https://www.amazon.in/dp/B0CS3QLZRD?tag=nammaveetubas-21",
+      "published_at": "2026-12-13T12:02:09.190Z"
     },
     {
       "id": "amz-B0HT9Z76RJ",
@@ -102,20 +102,20 @@
       "published_at": "2026-12-20T16:56:54.992Z"
     },
     {
-      "id": "amz-B0HTYMVZKP",
-      "asin": "B0HTYMVZKP",
-      "title": "Bilona A2 Gir Cow Ghee, 1 Kg @1199 . Buy Max Qty | 500g @999 •",
+      "id": "amz-B0C627BWQC",
+      "asin": "B0C627BWQC",
+      "title": "GO DESi Peanut Chikki Bar (50 Pcs) @249. •",
       "store": "Amazon.in",
       "category": "Dry Fruits & Oil",
       "price_verified": true,
-      "current_price": 1199,
-      "deal_price": 1199,
+      "current_price": 249,
+      "deal_price": 249,
       "mrp": 0,
       "discount_pct": 0,
       "savings_amount": 0,
       "image_url": null,
-      "affiliate_url": "https://www.amazon.in/dp/B0HTYMVZKP?tag=nammaveetubas-21",
-      "published_at": "2026-12-22T11:04:04.353Z"
+      "affiliate_url": "https://www.amazon.in/dp/B0C627BWQC?tag=nammaveetubas-21",
+      "published_at": "2026-11-29T12:59:26.780Z"
     },
     {
       "id": "amz-B0BRWNLPHL",
@@ -182,20 +182,20 @@
       "published_at": "2026-12-07T21:28:48.858Z"
     },
     {
-      "id": "amz-B0CS3QLZRD",
-      "asin": "B0CS3QLZRD",
-      "title": "Dates Dry Fruit Barfi, 200 gm @199. •",
+      "id": "amz-B0HTYMVZKP",
+      "asin": "B0HTYMVZKP",
+      "title": "Bilona A2 Gir Cow Ghee, 1 Kg @1199 . Buy Max Qty | 500g @999 •",
       "store": "Amazon.in",
       "category": "Dry Fruits & Oil",
       "price_verified": true,
-      "current_price": 199,
-      "deal_price": 199,
+      "current_price": 1199,
+      "deal_price": 1199,
       "mrp": 0,
       "discount_pct": 0,
       "savings_amount": 0,
       "image_url": null,
-      "affiliate_url": "https://www.amazon.in/dp/B0CS3QLZRD?tag=nammaveetubas-21",
-      "published_at": "2026-12-13T12:02:09.190Z"
+      "affiliate_url": "https://www.amazon.in/dp/B0HTYMVZKP?tag=nammaveetubas-21",
+      "published_at": "2026-12-22T11:04:04.353Z"
     },
     {
       "id": "amz-B0F79SN5L4",
